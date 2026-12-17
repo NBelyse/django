@@ -1,0 +1,50 @@
+
+
+{% extends 'base.html' %}
+{% block title %}Home{% endblock %}
+
+{% block content %}
+    <div class="hero">
+        <h1>Welcome to My Site</h1>
+        <p>We build simple, useful web applications.</p>
+        <a class="btn" href="{% url 'contact' %}">Get in touch</a>
+    </div>
+
+    <div class="stats">
+        <div class="stat"><strong>25+</strong>Projects done</div>
+        <div class="stat"><strong>15</strong>Happy clients</div>
+        <div class="stat"><strong>3</strong>Years of experience</div>
+    </div>
+
+    <h2>What would you like to see?</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>About us</h3>
+            <p>Learn who we are and what we believe in.</p>
+            <a href="{% url 'about' %}">Read more &rarr;</a>
+        </div>
+        <div class="card">
+            <h3>Services</h3>
+            <p>See everything we can build for you.</p>
+            <a href="{% url 'services' %}">View services &rarr;</a>
+        </div>
+        <div class="card">
+            <h3>Contact</h3>
+            <p>Have a question? Send us a message.</p>
+            <a href="{% url 'contact' %}">Contact us &rarr;</a>
+        </div>
+    </div>
+{% endblock %}
+
+
+  {% comment %} {% extends 'base.html' %}
+
+{% block title %}Home{% endblock %}
+
+{% block content %}
+    <h1>Welcome</h1>
+    <p>Choose a page to visit:</p>
+    <a class="card-link" href="{% url 'about' %}">About</a>
+    <a class="card-link" href="{% url 'services' %}">Services</a>
+    <a class="card-link" href="{% url 'contact' %}">Contact</a>
+{% endblock %} {% endcomment %}

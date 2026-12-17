@@ -1,0 +1,38 @@
+
+
+{% extends 'base.html' %}
+{% block title %}About{% endblock %}
+
+{% block content %}
+    <h1>About Us</h1>
+    <p>We are a small team of software developers based in Kigali. We turn ideas into working web applications, from simple websites to full management systems.</p>
+
+    <h2>Our mission</h2>
+    <p>To make good software easy to use and affordable for local businesses and schools.</p>
+
+    <h2>Our values</h2>
+    <div class="grid">
+        <div class="card"><h3>Quality</h3><p>We test our work before we hand it over.</p></div>
+        <div class="card"><h3>Honesty</h3><p>Clear prices and realistic deadlines.</p></div>
+        <div class="card"><h3>Learning</h3><p>We keep improving with every project.</p></div>
+    </div>
+
+    <h2>Our team</h2>
+    <div class="grid">
+        <div class="card"><h3>Belyse</h3><p>Lead developer</p></div>
+        <div class="card"><h3>Team member 2</h3><p>Designer</p></div>
+        <div class="card"><h3>Team member 3</h3><p>Database specialist</p></div>
+    </div>
+
+    <a href="{% url 'home' %}">&larr; Back to Home</a>
+{% endblock %}
+
+  {% comment %} {% extends 'base.html' %}
+
+{% block title %}About{% endblock %}
+
+{% block content %}
+    <h1>About</h1>
+    <p>This is the about page. Write something about yourself or your project here.</p>
+    <a href="{% url 'home' %}">&larr; Back to Home</a>
+{% endblock %} {% endcomment %}

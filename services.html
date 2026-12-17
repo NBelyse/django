@@ -1,0 +1,52 @@
+
+{% extends 'base.html' %}
+{% block title %}Services{% endblock %}
+
+{% block content %}
+    <h1>Our Services</h1>
+    <p>Here is what we can do for you.</p>
+
+    <div class="grid">
+        <div class="card">
+            <h3>Web design</h3>
+            <p>Clean, mobile-friendly websites that are easy to navigate.</p>
+        </div>
+        <div class="card">
+            <h3>Software development</h3>
+            <p>Custom applications built with Python and Django.</p>
+        </div>
+        <div class="card">
+            <h3>Database setup</h3>
+            <p>Design and setup of databases such as SQLite and PostgreSQL.</p>
+        </div>
+        <div class="card">
+            <h3>Training</h3>
+            <p>Lessons on programming and web development for beginners.</p>
+        </div>
+        <div class="card">
+            <h3>Maintenance</h3>
+            <p>Bug fixes, updates, and backups for your existing site.</p>
+        </div>
+        <div class="card">
+            <h3>Consulting</h3>
+            <p>Advice on how to plan and build your next project.</p>
+        </div>
+    </div>
+
+    <p>Interested in one of these? <a href="{% url 'contact' %}">Contact us</a>.</p>
+    <a href="{% url 'home' %}">&larr; Back to Home</a>
+{% endblock %}
+
+{% comment %} {% extends 'base.html' %}
+
+{% block title %}Services{% endblock %}
+
+{% block content %}
+    <h1>Service</h1>
+    <ul>
+        <li>Web design</li>
+        <li>Software development</li>
+        <li>Database setup</li>
+    </ul>
+    <a href="{% url 'home' %}">&larr; Back to Home</a>
+{% endblock %} {% endcomment %}
